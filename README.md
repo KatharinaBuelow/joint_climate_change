@@ -1,10 +1,10 @@
 # Wecome to the joint scenario analysis
 
-This will be the overall analysis
+This will be the overall analysis of EURO-CORDEX projections. 
 * comparison of CMIP5 / CMIP6 driven Ensembles and compare it to the BALANCED Ensemble.
 * Prudence Regions , IPCC regions
 
-* IPCC method of global warming levels
+* IPCC method of global warming [levels](GWL.md)
 
 Status of the [simulation](https://wcrp-cordex.github.io/simulation-status/CORDEX_CMIP6_status.html#EUR-12)
 
