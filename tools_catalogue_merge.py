@@ -237,13 +237,13 @@ def compare_with_esgf(df, esgf_df, match_cols, required_vars):
         esgf_available.drop(columns="esgf_variables"),
         on=match_cols,
         how="left"
-    )
+        )
 
     # Combination not found at ESGF
     df["available at esgf"] = df["available at esgf"].fillna(False)
     df["missing_variables_esgf"] = df["missing_variables_esgf"].fillna(
         "combination_not_found"
-    )
+        )
 
     # Convert True/False to yes/no
     df["available at esgf"] = df["available at esgf"].map({True: "yes", False: "no"})
