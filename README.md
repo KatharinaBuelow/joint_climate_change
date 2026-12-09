@@ -4,9 +4,11 @@ This will be the overall analysis of EURO-CORDEX projections.
 
 Comparison of CMIP5 / CMIP6 driven Ensembles and compare it to the BALANCED Ensemble.
 
-* Prudence [regions] , IPCC [regions](https://github.com/SantanderMetGroup/ATLAS/tree/devel/reference-regions/WGI-land-reference-regions-v5)
+We analyse two sets of regions:
+* Prudence [docs/regions.md] , IPCC [docs/regions.md]
 
-    look_at_regions.ipynb
+We stay as close as possible to the [c3s-atlas](git@github.com:ecmwf-projects/c3s-atlas.git)
+
 
 * IPCC method of global warming [levels](docs/GWL.md)
 
