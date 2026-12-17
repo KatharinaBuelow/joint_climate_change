@@ -5,7 +5,7 @@ This will be the overall analysis of EURO-CORDEX projections.
 Comparison of CMIP5 / CMIP6 driven Ensembles and compare it to the BALANCED Ensemble.
 
 We analyse two sets of regions:
-* [Prudence](docs/regions.md), [IPCC] [docs/regions.md]
+* [Prudence](docs/regions.md), [IPCC](docs/regions.md)
 
 We stay as close as possible to the [c3s-atlas](git@github.com:ecmwf-projects/c3s-atlas.git)
 
